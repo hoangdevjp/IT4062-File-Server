@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.o
+*.db
+*.db-*
+*.part
+/storage/
+/server/storage/
+/server/file_server
+/server/client
